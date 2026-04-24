@@ -54,6 +54,3 @@ presentation/    Final slide deck (PDF)
 - Phillips (2005) — Exponential demand form for pricing optimization
 - Lai (2019) — Epic/Ikon market effects on independent resorts
 
-## AI Disclosure
-
-This project used Claude (Anthropic) to assist with mathematical formulation, Python code development, model debugging, literature search, and document formatting. All modeling decisions, parameter assumptions, result interpretation, and business recommendations were made by the team.
